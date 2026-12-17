@@ -1,7 +1,7 @@
 {
   "name": "aws-kcl",
   "description": "Kinesis Client Library (KCL) in Node.js.",
-  "version": "3.2.0",
+  "version": "3.2.1",
   "author": {
     "name": "Amazon Web Services",
     "url": "http://aws.amazon.com/"

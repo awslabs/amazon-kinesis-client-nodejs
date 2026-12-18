@@ -273,6 +273,9 @@ In this release, we have abstracted these implementation details away and expose
 
 
 ## Release Notes
+### Release 3.2.1 (December 17, 2026)
+* [PR #512](https://github.com/awslabs/amazon-kinesis-client-nodejs/pull/512) Upgrade amazon-kinesis-client to 3.5.4 and regenerate pom.xml from the runtime dependencies of amazon-kinesis-client-multilang 3.5.4
+
 ### Release 3.2.0 (October 26, 2026)
 * [PR #501](https://github.com/awslabs/amazon-kinesis-client-nodejs/pull/501)
   * Upgrade amazon-kinesis-client from 3.1.3 to 3.5.3
